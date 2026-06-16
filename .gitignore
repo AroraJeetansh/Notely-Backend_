@@ -1,0 +1,10 @@
+# Ignore other workspace directories
+/database/
+/extension/
+/frontend/
+/shared/
+
+# Ignore backend secrets and dependencies
+/backend/node_modules/
+/backend/dist/
+/backend/.env
